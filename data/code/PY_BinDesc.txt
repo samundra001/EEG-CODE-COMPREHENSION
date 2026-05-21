@@ -1,0 +1,15 @@
+bin 1
+Well-Formed
+.{110,115}
+
+bin 2
+Semantically Implausible
+.{130,135}
+
+bin 3
+Structurally Invalid
+.{220,225}
+
+bin 4
+Doubly Anomalous
+.{240,245}

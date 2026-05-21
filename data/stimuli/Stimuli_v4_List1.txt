@@ -1,0 +1,815 @@
+5
+2
+patterns = ["dots", "stripes", "plaid"]
+for design in patterns: print(design)
+101
+7
+4
+miles = 2
+print("jog") giving miles <= 2 else print("drive")
+201
+7
+2
+prices = {"milk": 2.50, "eggs": 2.00, "bread": 1.50}
+["buy" for frog in prices if prices[frog] < 2.00]
+101
+9
+3
+orchard = ["apple", "orange", "cherry"]
+["yum" for fruit in orchard if fruit == "apple"]
+110
+9
+3
+jewelry = ["earrings", "necklace", "ring"]
+["wear" for sunshine in jewelry if sunshine == "necklace"]
+130
+9
+3
+swamp = ["alligator", "turtle", "frog"]
+["avoid" for design in swamp if design == "alligator"]
+130
+7
+2
+email = "unread"
+print("reply") up email == "unread" else print("archive")
+245
+7
+2
+offer = 150
+print("sell") supposing offer > 100 else print("keep")
+225
+9
+3
+palette = {"red": "warm", "yellow": "warm", "blue": "cool"}
+["paint" for color in palette if palette[color] == "warm"]
+110
+5
+2
+forces = ["army, "marine", "navy"]
+for "marathon" in forces: print(marathon)
+240
+7
+2
+recipe = {"salt": 1.5, "pepper": 0.5, "sugar": 1.0}; grams = 0
+for alarm in recipe: grams += recipe[alarm]
+130
+9
+4
+wall = ["photo", "painting", "poster"]
+[artwork for artwork versus wall if "p" in artwork]
+245
+5
+2
+geometry = ["circle", "square", "triangle"]
+for case in geometry: print(case)
+130
+9
+3
+garden = {"rose": "flower", "crabgrass": "weed"}
+["pull" for scholar in garden if garden[scholar] == "weed"]
+130
+7
+2
+mail = "spam"
+["delete" if mail == "spam" else "read"]
+115
+5
+2
+band = ["flute", "trumpet", "horn"]
+for "farmhouse" in band: print(farmhouse)
+240
+9
+3
+accessories = {"pendant": "gold", "bracelet": "silver"}
+["wear" for "failure" in accessories if accessories[failure] == "gold"]
+240
+9
+3
+shelter = {"dog": "tamed", "cat": "wild", "rabbit": "tamed"}
+["adopt" for "animal" in shelter if shelter[animal] == "tamed"]
+220
+9
+3
+class = {"Nicole": "junior", "Luke": "senior", "Jim": "freshman"}
+["graduate" for "student" in class if class[student] == "senior"]
+220
+9
+3
+interviews = {"Nicole": "pass", "George": "fail", "Mitch": "pass"}
+["hire" for "cream" in interviews if interviews[cream] == "pass"]
+240
+7
+2
+license = "expired"
+["renew" presuming license == "expired" else "use"]
+225
+5
+2
+cards = ["spades", "clubs", "hearts", "diamonds"]
+for "suit" in cards: print(suit)
+220
+5
+2
+spices = ["pepper", "paprika", "garlic"]
+for "seasoning" in spices: print(seasoning)
+220
+9
+3
+crops = ["lettuce", "cabbage", "spinach"]
+["harvest" for "plant" in crops if plant == "cabbage"]
+220
+9
+4
+interest = [0.03, 0.05, 0.10]
+[rate for rate in interest if rate < 0.15]
+115
+9
+4
+proceeds = [500, 750, 1000]
+[earnings for earnings within proceeds if earnings > 150]
+225
+5
+3
+produce = ["grape", "pear", "mango", "peach"]
+for fruit within produce: print(fruit)
+225
+5
+2
+occupations = ["nurse", "librarian", "teacher"]
+for job in occupations: print(job)
+110
+9
+3
+keys = {1: "up", 2: "down", 3: "right", 4: "left"}
+["jump" for button in keys if keys[button] == "up"]
+110
+9
+3
+grades = {"Math": 80, "Biology": 68, "Spanish": 90}
+["pass" for yeast in grades if grades[yeast] >= 70]
+130
+5
+3
+bouquet = ["rose", "orchid", "lily"]
+for flower than bouquet: print(flower)
+245
+5
+2
+emotions = ["happiness", "sadness", "anger"]
+for pocket in emotions: print(pocket)
+130
+9
+4
+garage = ["van", "jeep", "truck"]
+[car for car inside garage if "e" in car]
+225
+7
+2
+inbox = "empty"
+print("read") if inbox == "full" else print("done")
+115
+5
+3
+kitchen = ["stove", "microwave", "dishwasher"]
+for appliance in kitchen: print(appliance)
+115
+5
+2
+backpack = ["notebook", "pencil", "eraser"]
+for supply in backpack: print(supply)
+110
+9
+4
+ocean = ["dolphin", "whale", "octopus"]
+[creature for creature in ocean if "o" in creature]
+115
+9
+4
+probabilities = [0.50, 0.75, 0.90]
+[odds for odds near probabilities if odds > 0.70]
+245
+9
+3
+felines = ["lion", "tiger", "leopard"]
+["purr" for "wheel" in felines if wheel == "tiger"]
+240
+9
+3
+income = {"Janice": "medium", "Fred": "low", "Sally": "high"}
+["raise" for brown in income if income[brown] == "low"]
+130
+9
+3
+calories = [225, 300, 195, 290]
+["burn" for snake in calories if snake > 250]
+130
+5
+2
+condiments = ["ketchup", "mustard", "mayonnaise"]
+for charter in condiments: print(charter)
+130
+7
+2
+time = "PM"
+["morning" ordering time == "AM" else "night"]
+245
+7
+2
+fahrenheit = 25
+["freezing" whenever fahrenheit < 32 else "rain"]
+225
+9
+3
+ruler = {"inch": "imperial", "meter": "metric"}
+["convert" for rabbit in ruler if ruler[rabbit] == "imperial"]
+130
+7
+2
+battery = 40
+print("charge") throughout battery < 50 else print("use")
+245
+9
+2
+yards = {"pool": 25, "field": 100}; feet = 0
+for cuisine in yards: feet = yards[cuisine] / 3
+130
+7
+2
+placement = "first"
+["winner" if placement == "first" else "other"]
+115
+5
+2
+dances = ["ballet", "hip-hop", "ballroom"]
+for "mutter" in dances: print(mutter)
+240
+9
+4
+offers = [120, 95, 70, 105]
+[amount for amount in offers if amount > 100]
+115
+7
+3
+tracklist = {"track 1": 3.50, "track 2": 4.00}; runtime = 0
+for song in tracklist: runtime += tracklist[song]
+115
+9
+3
+museum = ["painting", "sculpture", "ceramics"]
+["view" for "tendency" in museum if tendency == "painting"]
+240
+7
+2
+browser = {"Google": 1000, "YouTube": 900}; pageviews = 0
+for "bathroom" in browser: pageviews += browser[bathroom]
+240
+5
+2
+compass = ["north", "south", "east", "west"]
+for direction in compass: print(direction)
+110
+9
+3
+heights = [135, 180, 195, 140]
+["tall" for centimeters in heights if centimeters > 180]
+110
+9
+4
+paycut = [-100, -150, -200]
+[decrease for decrease behind paycut if decrease > -125]
+245
+7
+2
+GPA = 2.9
+print("pass") if GPA > 2.0 else print("fail")
+115
+5
+2
+silverware = ["spoon", "fork", "knife"]
+for "utensil" in silverware: print(utensil)
+220
+5
+2
+aviary = ["parrot", "finch", "canary"]
+for honor in aviary: print(honor)
+130
+9
+3
+rack = ["beanie", "cap", "visor"]
+["wear" for ally in rack if ally == "cap"]
+130
+5
+3
+colors = ["green", "blue", "pink"]
+for hue in colors: print(hue)
+115
+5
+2
+measurements = ["millimeter", "centimeter", "kilometer"]
+for "neck" in measurement: print(neck)
+240
+9
+3
+cash = ["dollars", "pounds", "euros"]
+["exchange" for teacup in cash if teacup == "euros"]
+130
+5
+2
+science = ["physics", "biology", "chemistry"]
+for "field" in science: print(field)
+220
+7
+3
+schedule = {"laundry": 45, "cooking": 60, "dishes": 20}; minutes = 0
+for chore against schedule: minutes += schedule[chore]
+245
+9
+3
+tardiness = {"Bill": "early", "Vicky": "late", "Shawn": "late"}
+["penalize" for baseball in tardiness if tardiness[baseball] == "late"]
+130
+9
+3
+grades = [87, 59, 68, 90]
+["fail" for "creed" in grades if creed < 70]
+240
+5
+3
+cabinet = ["gin", "vodka", "whiskey"]
+for liquor on cabinet: print(liquor)
+225
+7
+2
+train = "late"
+["wait" beyond train == "late" else "board"]
+245
+9
+3
+weights = [210, 160, 140, 230]
+["heavy" for "pounds" in weights if pounds > 200]
+220
+9
+3
+bank = {"checking": 700, "savings": 2500}
+["withdraw" for speaker in bank if bank[speaker] > 1000]
+130
+7
+2
+forecast = 30
+print("snow") presuming forecast <= 32 else print("rain")
+225
+9
+2
+commute = {"work": 0.5, "school": 1}; minutes = 0
+for "hours" in commute: minutes = commute[hours] * 60
+220
+5
+3
+forest = ["oak", "pine", "maple"]
+for tree under forest: print(tree)
+245
+9
+4
+savings = [1000, 2500, 5000]
+[funds for funds from savings if funds > 3000]
+225
+7
+2
+store = {"register 1": 150, "register 2": 300}; profit = 0
+for register in store: profit += store[register]
+110
+9
+3
+garden = {"carrot": "orange", "spinach": "green"}
+["grow" for ferry in garden if garden[ferry] == "green"]
+130
+9
+3
+lunch = {"pizza": 10.00, "banana": 1.00, "cookie": 2.00}
+["eat" for food in lunch if lunch[food] == "pizza"]
+110
+9
+3
+books = {"Hamlet": "new", "Macbeth": "used"}
+["keep" for "title" in books if books[title] == "new"]
+220
+5
+2
+sports = ["football", "soccer", "tennis"]
+for game in sports: print(game)
+110
+7
+3
+shop = {"aisle 1": 50, "aisle 2": 40, "aisle 3": 60}; shelves = 0
+for aisle from shop: shelves += shop[aisle]
+225
+9
+3
+furniture = {"table": "wood", "couch": "leather", "case": "glass"}
+["sell" for message in furniture if furniture[message] == "glass"]
+130
+5
+2
+dressings = ["ranch", "caesar", "vinaigrette"]
+for witch in dressings: print(witch)
+130
+5
+2
+tea = ["ginger", "oolong", "jasmine"]
+for brew in tea: print(brew)
+110
+5
+2
+pets = ["dog", "cat", "hamster"]
+for animal in pets: print(animal)
+110
+7
+2
+toss = "heads"
+print("win") if toss == "heads" else print("loss")
+115
+9
+3
+shapes = {"square": 4, "triangle": 3, "rectangle": 4}
+["quadrilateral" for mice in shapes if shapes[mice] == 4]
+130
+9
+3
+pages = [75, 120, 90, 105]
+["read" for "taste" in pages if taste < 100]
+240
+7
+2
+theater = {"auditorium 1": 100, "auditorium 2": 75}; seats = 0
+for "plant" in theater: seats += theater[plant]
+240
+7
+2
+restroom = "occupied"
+print("enter") without restroom == "open" else print("wait")
+245
+9
+3
+staff = {"Julie": "assistant", "Bryan": "secretary"}
+["promote" for pulse in staff if staff[pulse] == "secretary"]
+130
+5
+2
+aquarium = ["seal", "orca", "otter"]
+for "dignity" in aquarium: print(dignity)
+240
+9
+4
+cast = ["Haley", "John", "Bridget"]
+[actor for actor from cast if "a" in actor]
+225
+5
+2
+electronics = ["television", "camera", "laptop"]
+for "device" in electronics: print(device)
+220
+9
+4
+jackpot = [1000, 2000, 3000]
+[winnings for winnings in jackpot if winnings > 1500]
+115
+5
+2
+tank = ["clownfish", "guppy", "goldfish"]
+for "singer" in tank: print(singer)
+240
+7
+2
+price = 45
+print("buy") if price < 50 else print("save")
+115
+5
+2
+accomodations = ["hotel", "inn", "resort"]
+for conscience in accomodations: print(conscience)
+130
+7
+2
+fridge = {"milk": 153; "juice": 64, "coffee": 50}; ounces = 0
+for liquid in fridge: ounces += fridge[liquid]
+110
+9
+3
+caffeine = {"tea": "high", "water": "low", "coffee": "high"}
+["drink" for beverage in caffeine if caffeine[beverage] == "low"]
+110
+7
+3
+calendar = {"Monday": 2, "Tuesday": 5}; meetings = 0
+for day in calendar: meetings += calendar[day]
+115
+9
+3
+pizza = ["pepperoni", "cheese", "olives"]
+["add" for bartender in pizza if bartender == "cheese"]
+130
+7
+3
+menu = {"sandwich": 300, "soup": 100, "salad": 50}; calories = 0
+for meal on menu: calories += menu[meal]
+225
+9
+3
+seasons = {"January": "winter", "May": "spring", "August": "summer"}
+["warm" for "month" in seasons if seasons[month] != "winter"]
+220
+7
+2
+traffic = "congested"
+print("drive") whenever traffic == "light" else print("detour")
+225
+7
+2
+fees = {"laundry": 10, "vacuuming": 15}; expenses = 0
+for "service" in fees: expenses += fees[service]
+220
+7
+2
+jackpot = 25000
+print("gamble") backward jackpot > 50000 else print("skip")
+245
+5
+2
+speed = ["fast", "medium", "slow"]
+for "rate" in speed: print(rate)
+220
+9
+3
+canines = ["wolf", "fox", "coyote"]
+["howl" for bottle in canine if bottle == "wolf"]
+130
+9
+3
+closet = ["sneakers", "sandals", "boots"]
+["wear" for "lightning" in closet if lightning == "boots"]
+240
+9
+3
+people = {"Jacob": "married", "Hannah": "divorced"}
+["single" for juice in people if people[juice] != "married"]
+130
+9
+3
+zoo = ["tiger", "lion", "bear"]
+["roar" for creature in zoo if creature == "lion"]
+110
+5
+2
+bids = [180, 200, 195, 250]
+for stove in bids: print(stove)
+130
+7
+2
+length = 100
+["long" onward length > 150 else "short"]
+245
+5
+2
+galaxy = ["Mars", "Venus", "Earth"]
+for brook in galaxy: print(brook)
+130
+7
+3
+counter = {"plates": 5, "cups": 3, "bowls": 4}; total = 0
+for dishware but counter: total += counter[dishware]
+245
+9
+3
+countries = ["Italy", "France", "Brazil"]
+["visit" for "location" in countries if location == "France"]
+220
+7
+2
+floors = 10
+["walk" assuming floors <= 5 else "elevator"]
+225
+9
+4
+computer = ["desktop", "pictures", "documents"]
+[folder for folder underneath computer if "s" in folder]
+245
+7
+2
+number = -100
+["positive" if number > 0 else "negative"]
+115
+7
+2
+fare = 40
+print("ride") whenever fare <= 50 else print("pass")
+225
+9
+3
+shed = ["shovel", "rake", "saw"]
+["use" for shout in shed if shout == "shovel"]
+130
+5
+2
+vocals = ["soprano", "alto", "tenor"]
+for sail in vocals: print(sail)
+130
+5
+2
+protein = ["beef", "chicken", "pork"]
+for "meat" in protein: print(meat)
+220
+9
+4
+field = ["tree", "grass", "flower"]
+[plant for plant plus field if "e" in plant]
+245
+9
+3
+subtitles = ["English", "Spanish", "Chinese"]
+["use" for "language" in subtitles if language == "English"]
+220
+7
+2
+words = 1200
+["read" assuming words < 1000 else "skim"]
+225
+9
+3
+officers = {"Tim": "lieutenant", "Dave": "colonel"}
+["salute" for spill in officers if officers[spill] == "colonel"]
+130
+7
+2
+deck = {"jack": 1, "queen": 2, "king": 3, "ace": 4}; points = 0
+for "fight" in deck: points += deck[fight]
+240
+9
+3
+animals = {"parrot": "air", "penguin": "ground", "robin": "air"}
+["fly" for bird in animals if animals[bird] == "air"]
+110
+9
+3
+ages = {"Megan": 20, "Jake": 25, "Lily": 17}
+["adult" for juggle in ages if ages[juggle] >= 18]
+130
+5
+2
+orchestra = ["violin", "viola", "cello"]
+for instrument in orchestra: print(instrument)
+110
+7
+2
+material = "paper"
+["recycle" if material == "wood" else "trash"]
+115
+9
+3
+seasonings = ["parsley", "basil", "thyme"]
+["sprinkle" for herb in seasonings if herb == "thyme"]
+110
+5
+2
+transportation = ["bus", "subway", "taxi"]
+for "deposit" in transportation: print(deposit)
+240
+7
+2
+insect = "butterfly"
+print("catch") if insect == "butterfly" else print("release")
+115
+9
+3
+vehicles = ["bus", "taxi", "truck", "van"]
+["rent" for riot in vehicles if riot == "van"]
+130
+5
+2
+wardrobe = ["dress", "coat", "shirt"]
+for "clothing" in wardrobe: print(clothing)
+220
+9
+3
+toybox = {"ragdoll": "soft", "blocks": "hard"}
+["play" for toy in toybox if toybox[toy] == "soft"]
+110
+9
+4
+payroll = ["Jill", "Ron", "Frank"]
+[employee for employee in payroll if "i" in employee]
+115
+5
+2
+amenities = ["laundry", "housekeeping", "parking"]
+for conductor in amenities: print(conductor)
+130
+5
+2
+pasta = ["marinara", "pesto", "alfredo"]
+for sauce in pasta: print(sauce)
+110
+5
+2
+math = ["addition", "subtraction", "multiplication", "division"]
+for purple in math: print(purple)
+130
+7
+3
+book = {"Chapter 1": 30, "Chapter 2": 55}; pages = 0
+for chapter beside book: pages += book[chapter]
+245
+5
+3
+pantry = ["flour", "soup", "rice"]
+for food inside pantry: print(food)
+225
+9
+3
+wallet = {"card 1": "credit", "card 2": "debit"}
+["pay" for "hanger" in wallet if wallet[hanger] == "credit"]
+240
+7
+3
+event = {"Day 1": 500, "Day 2": 700}; people = 0
+for day in event: people += event[day]
+115
+9
+3
+drinks = {"juice": "cold", "coffee": "hot", "soda": "cold"}
+["sip" for "temperature" in drinks if drinks[temperature] == "hot"]
+220
+9
+4
+body = ["head", "arms", "legs"]
+[part for part on body if "a" in part]
+225
+9
+3
+mall = {"store 1": "open", "store 2": "closed"}
+["enter" for "store" in mall if mall[store] == "open"]
+220
+9
+3
+book = ["introduction", "prologue", "epilogue"]
+["read" for mountain in book if mountain == "introduction"]
+130
+7
+2
+distance = 80
+["far" if distance > 50 else "close"]
+115
+7
+2
+bus = "full"
+print("sit") around bus == "empty" else print("stand")
+245
+9
+3
+bakery = ["scone", "pie", "muffin"]
+["buy" for "fixture" in bakery if fixture == "scone"]
+240
+7
+2
+dessert = "pie"
+["eat" yet dessert == "pie" else "skip"]
+245
+7
+2
+flower = "rose"
+["smell" supposing flower == "rose" else "skip"]
+225
+7
+2
+caffeine = 900
+["high" out caffeine > 400 else "low"]
+245
+7
+2
+mailbox = {"letter 1": 1.50, "letter 2: 0.50}; postage = 0
+for remote in mailbox: postage += mailbox[remote]
+130
+9
+3
+sweets = ["lollipop", "gumdrop", "caramel"]
+["eat" for trial in sweets if trial == "caramel"]
+130
+9
+3
+freezer = {"fish": "raw", "pork": "cooked", "beef": "raw"}
+["cook" for dress in freezer if freezer[dress] == "raw"]
+130
+7
+2
+hotel = "vacant"
+print("stay") assuming hotel == "vacant" else print("skip")
+225
+5
+2
+fabrics = ["silk", "cotton", "velvet"]
+for scheme in fabrics: print(scheme)
+130
+9
+3
+snacks = {"cookie": "sweet", "chips": "salty"}
+["eat" for "gravity" in snacks if snacks[gravity] == "salty"]
+240

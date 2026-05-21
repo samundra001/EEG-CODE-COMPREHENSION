@@ -1,0 +1,13 @@
+After the last unit has been displayed, an ACCEPTABLE? YES / NO
+prompt will appear. The order of the words YES and NO will appear
+on the screen in the same order as the buttons on your mouse.
+Please answer according to the line of code you have just seen.
+If you are unsure, make your best guess. Note that you will have
+30 seconds to make your response before the screen progresses automatically.
+
+After you make your response, the READY? prompt will appear once more,
+signaling the beginning of the next trial. Take some time to cough,
+sneeze, rest your eyes, etc. and click any button when you are ready
+to see the next line of code. 
+
+Press a mouse button to continue.

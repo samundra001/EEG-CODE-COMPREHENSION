@@ -1,0 +1,18 @@
+Each trial will begin with a READY? prompt, which will require
+you to press any button when you are ready to proceed. Note
+that the screen will automatically progress after 30 seconds.
+
+Following the prompt, you will see the global variables
+that will be referenced in the upcoming line of code.
+Please take some time to remember them the best you can.
+They will not reappear once the trial begins. You will
+have 15 seconds to read the variables, or you may
+proceed sooner by pressing any button.
+
+Next, the line of code will begin to appear.
+
+First, you will see a plus symbol (+) in red in the
+middle of the screen. Keep your eyes on this location.
+The line of code will appear, one unit at a time, until it is complete.
+
+Press a mouse button to continue.

@@ -1,0 +1,7 @@
+Trash/
+outputs/
+*.npz
+*.npy
+__pycache__/
+*.pyc
+.DS_Store

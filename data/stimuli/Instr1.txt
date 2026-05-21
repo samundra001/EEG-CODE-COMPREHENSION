@@ -1,0 +1,9 @@
+In this task you will be asked to determine whether individual
+lines of Python code are ACCEPTABLE or not. You do not have to
+actually determine the output of the code.
+
+Please pay attention to the instructions in their entirety.
+They will NOT be repeated once the task begins.
+To start, please put your hand on the mouse.
+
+Once you’ve done so, please press a button to proceed.

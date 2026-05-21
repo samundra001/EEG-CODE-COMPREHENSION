@@ -1,0 +1,19 @@
+Here is an example of a trial you may see. 
+
+This global variable will be presented on its own screen. 
+
+color = “yellow”
+
+Note that these may be strings, numerical values, lists, or dictionaries.
+Any defined variables are only relevant for the upcoming line of code.
+
+After you click to continue, a line of code such as the one below will
+appear one unit at a time, as defined by blank space.
+
+print(“paint”) if color == “yellow” else print(“skip”)
+
+This line of code is acceptable, so you would press the correct
+mouse button for “YES.”
+
+Press a mouse button to continue.
+

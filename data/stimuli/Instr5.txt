@@ -1,0 +1,12 @@
+Today, you will do 4 blocks of 40 lines of code each.
+During each block, we’ll turn down the lights and go
+into the control room next door. In between each block,
+we’ll come in to check on you, turn up the lights, and
+get you some water if you’d like some. We may also come
+in periodically throughout the experiment to make adjustments
+to the sensors. In that event, we will pause the program
+and let you know on the monitor just to the right of your
+computer screen that we are pausing the program to adjust the sensors.
+
+We’re going to start by doing a few practice trials for you
+to get the hang of the experiment. Press any button when you’re ready to begin.
